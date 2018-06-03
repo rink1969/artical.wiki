@@ -26,6 +26,7 @@
 ## Rust
 - [聊聊Rust的Affine Type](https://zhuanlan.zhihu.com/p/36591263)
 - [The Pain Of Real Linear Types in Rust](https://gankro.github.io/blah/linear-rust/)
+- [一些历史](http://pauillac.inria.fr/~fpottier/slides/fpottier-2007-05-linear-bestiary.pdf)
 ## 参考书籍
 - 《罗素的故事》
 - 《逻辑的引擎》
