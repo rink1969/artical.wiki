@@ -14,7 +14,7 @@
 ## 类型系统
 [类型和程序设计语言](https://github.com/ultimate-lambda/book-reviews/wiki/%E7%B1%BB%E5%9E%8B%E5%92%8C%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%AD%E8%A8%80)
 ## 范畴论
-https://blog.oyanglul.us/grokking-monad/part1
+[范畴论完全装逼手册](https://blog.oyanglul.us/grokking-monad/part1)
 ## 笛卡尔闭范畴
 [如何理解笛卡尔闭范畴以及它与函数式编程的关系？](https://www.zhihu.com/question/35553452)
 ## Monad
