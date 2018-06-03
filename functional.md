@@ -16,8 +16,7 @@
 ## 范畴论
 [范畴论完全装逼手册](https://blog.oyanglul.us/grokking-monad/part1)
 ## 笛卡尔闭范畴
-- [语言背后的代数学（九）：笛卡尔闭范畴](https://zhuanlan.zhihu.com/p/35281476)
-- [如何理解笛卡尔闭范畴以及它与函数式编程的关系？](https://www.zhihu.com/question/35553452)
+[语言背后的代数学（九）：笛卡尔闭范畴](https://zhuanlan.zhihu.com/p/35281476)
 ## Monad
 [什么是 Monad ](https://www.zhihu.com/question/19635359)
 ## Affine Types
