@@ -20,7 +20,8 @@
 ## Monad
 [什么是 Monad ](https://www.zhihu.com/question/19635359)
 ## Affine Types
-[Affine Types - Introductory reading](http://lambda-the-ultimate.org/node/5316)
+- [Affine Types - Introductory reading](http://lambda-the-ultimate.org/node/5316)
+- [聊聊Rust的Affine Type](https://zhuanlan.zhihu.com/p/36591263)
 ## 总结
 [Physics, Topology, Logic and Computation: A Rosetta Stone](http://math.ucr.edu/home/baez/rosetta.pdf)
 
