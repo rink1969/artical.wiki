@@ -20,11 +20,12 @@
 ## Monad
 [什么是 Monad ](https://www.zhihu.com/question/19635359)
 ## Affine Types
-- [Affine Types - Introductory reading](http://lambda-the-ultimate.org/node/5316)
-- [聊聊Rust的Affine Type](https://zhuanlan.zhihu.com/p/36591263)
-## 总结
+[Affine Types - Introductory reading](http://lambda-the-ultimate.org/node/5316)
+## 罗塞塔石碑
 [Physics, Topology, Logic and Computation: A Rosetta Stone](http://math.ucr.edu/home/baez/rosetta.pdf)
-
+## Rust
+- [聊聊Rust的Affine Type](https://zhuanlan.zhihu.com/p/36591263)
+- [The Pain Of Real Linear Types in Rust](https://gankro.github.io/blah/linear-rust/)
 ## 参考书籍
 - 《罗素的故事》
 - 《逻辑的引擎》
